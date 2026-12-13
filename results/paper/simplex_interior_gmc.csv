@@ -1,0 +1,3 @@
+variant,M_2,TopoPlaus,kNN,cost
+vertex,0.861,0.925,1.435,2.665
+simplex-interior,0.866,0.93,1.433,2.655

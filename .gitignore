@@ -1,0 +1,19 @@
+# raw data (see README, "Data") and generated intermediates
+*.npz
+HelocData.csv
+heloc.csv
+heloc_dataset_v1.csv
+CreditScoring.csv
+cs-training.csv
+GiveMeSomeCredit.csv
+genre_ckpt_*.pt
+# outputs written by the scripts into the working directory
+/*.csv
+/*.json
+/*.png
+/*.pdf
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

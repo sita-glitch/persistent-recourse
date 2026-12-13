@@ -1,0 +1,7 @@
+reference,reference_cost,method,M2_at_reference_cost,note
+naive,1.799140453338623,RPHCR,0.9919634806131651,extrapolated (ref cost outside this method's swept range)
+naive,1.799140453338623,ROAR,0.9905412456674388,interpolated
+naive,1.799140453338623,G-DiRRAc,0.8548174030658251,extrapolated (ref cost outside this method's swept range)
+phcr_default,2.2493011951446533,RPHCR,0.9919634806131651,interpolated
+phcr_default,2.2493011951446533,ROAR,0.9929238765981044,interpolated
+phcr_default,2.2493011951446533,G-DiRRAc,0.8548174030658251,extrapolated (ref cost outside this method's swept range)
